@@ -3294,10 +3294,19 @@ a{color:inherit}
         </div>
         <a onclick="showPage('commercial')" id="nav-commercial">Commercial</a>
       </div>
-      <div class="logo" onclick="showPage('home')">
+      <div class="logo" onclick="showPage('home')" style="position:relative;">
         <img src="sfwd-brand-logo.png"
              alt="South Florida Windows &amp; Doors"
              class="logo-img">
+        <!-- Santa hat -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 55" style="position:absolute;top:-16px;right:-4px;width:32px;height:auto;pointer-events:none;transform:rotate(12deg);" aria-hidden="true">
+          <!-- Hat body -->
+          <polygon points="25,3 4,46 46,46" fill="#CC1111"/>
+          <!-- White fur band -->
+          <rect x="2" y="41" width="46" height="12" rx="6" fill="white"/>
+          <!-- Pom-pom -->
+          <circle cx="25" cy="5" r="8" fill="white"/>
+        </svg>
       </div>
       <div class="nav-right">
         <a onclick="showPage('financing')"  id="nav-financing">Financing</a>
